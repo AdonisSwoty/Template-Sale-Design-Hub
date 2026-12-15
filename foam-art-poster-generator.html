@@ -199,11 +199,11 @@
       <div class="step-desc">แก้ไขข้อความสีขาวในแถบสีแดงด้านล่างของภาพ ข้อความยาวจะบีบให้พอดีความกว้างภาพอัตโนมัติ</div>
       <div class="field" style="margin-top:0;">
         <label>บรรทัดที่ 1 (ตัวใหญ่)</label>
-        <input type="text" class="txt" id="dayL1" value="แจก Foam art ฟรีวันละ 10 แก้ว">
+        <input type="text" class="txt" id="dayL1" value="สามารถใส่รายละเอียด">
       </div>
       <div class="field">
         <label>บรรทัดที่ 2 (ตัวเล็ก)</label>
-        <input type="text" class="txt" id="dayL2" value="ตั้งแต่เวลา 18:00 น. เป็นต้นไป">
+        <input type="text" class="txt" id="dayL2" value="โปรโมชั่นของร้านนั้นๆ ได้">
       </div>
       <div class="field">
         <label>ขนาดตัวอักษร <span class="val" id="dayScaleVal">100%</span></label>
@@ -488,7 +488,7 @@ function render(c, W, mode){
 }
 
 // ---- Foam Art Day template ----
-let dayL1 = 'แจก Foam art ฟรีวันละ 10 แก้ว', dayL2 = 'ตั้งแต่เวลา 18:00 น. เป็นต้นไป';
+let dayL1 = 'สามารถใส่รายละเอียด', dayL2 = 'โปรโมชั่นของร้านนั้นๆ ได้';
 const DAY_FONT = "'DBHelvethaicaXBd', 'DBHelvethaicaX', sans-serif";  // DB Helvethaica X Bd Cond, used for the editable bottom text of Foam Art Day
 const DAY_ROT = -3.4*Math.PI/180;   // the red band is tilted by about 3.4°
 function renderDay(c, L, key, state, T){
